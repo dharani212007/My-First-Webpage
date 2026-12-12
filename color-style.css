@@ -1,0 +1,83 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.5s;
+}
+
+.container {
+    background-color: white;
+    max-width: 550px;
+    margin: 100px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px lightgray;
+}
+
+h1 {
+    color: darkblue;
+}
+
+p {
+    color: gray;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#redBtn {
+    background-color: red;
+}
+
+#greenBtn {
+    background-color: green;
+}
+
+#blueBtn {
+    background-color: blue;
+}
+
+#yellowBtn {
+    background-color: gold;
+    color: black;
+}
+
+#resetBtn {
+    background-color: gray;
+}
+
+#randomBtn {
+    background-color: purple;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+h2 {
+    color: darkblue;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 40px auto;
+        padding: 20px;
+    }
+}
