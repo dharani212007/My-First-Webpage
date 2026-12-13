@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Counter App</title>
+    <style>
+        body {
+            background-color: lavender;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+        .container {
+            background-color: white;
+            width: 300px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+        }
+        h1 {
+            color: purple;
+        }
+        #count {
+            font-size: 50px;
+            color: darkblue;
+            margin: 20px;
+        }
+        button {
+            background-color: purple;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 8px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>My Counter App</h1>
+        <h2 id="count">0</h2>
+        <button onclick="increaseCount()">Increase</button>
+        <button onclick="decreaseCount()">Decrease</button>
+        <button onclick="resetCount()">Reset</button>
+    </div>
+    <script>
+        let count = 0;
+        function increaseCount() {
+            count++;
+            document.getElementById("count").textContent = count;
+        }
+        function decreaseCount() {
+            if (count > 0) {
+                count--;
+                document.getElementById("count").textContent = count;
+            }
+        }
+        function resetCount() {
+            count = 0;
+            document.getElementById("count").textContent = count;
+        }
+    </script>
+</body>
+</html>
