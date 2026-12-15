@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="game-style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Guess the Number!</h1>
+        <p>Guess a number between 1 and 20.</p>
+        <input type="number" id="guessInput"
+        placeholder="Enter your guess" min="1" max="20">
+        <button onclick="checkGuess()">Check Guess</button>
+        <p id="message">Start guessing!</p>
+        <p id="attempts">Attempts remaining: 5</p>
+        <button id="playAgain" onclick="restartGame()" hidden>
+            Play Again
+        </button>
+    </div>
+    <script src="game-script.js"></script>
+</body>
+</html>
