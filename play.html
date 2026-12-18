@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="game-design.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Rock Paper Scissors</h1>
+        <p>Choose your option!</p>
+        <div class="buttons">
+            <button onclick="playGame('Rock')">✊ Rock</button>
+            <button onclick="playGame('Paper')">✋ Paper</button>
+            <button onclick="playGame('Scissors')">✌ Scissors</button>
+        </div>
+        <h3 id="userChoice">Your Choice: -</h3>
+        <h3 id="computerChoice">Computer Choice: -</h3>
+        <h2 id="result">Let's Play!</h2>
+        <div class="score">
+            <p>Your Score: <span id="userScore">0</span></p>
+            <p>Computer Score: <span id="computerScore">0</span></p>
+        </div>
+        <button class="restart" onclick="restartGame()">
+            Restart Game
+        </button>
+    </div>
+    <script src="game-logic.js"></script>
+</body>
+</html>
