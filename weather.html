@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Weather Dashboard</title>
+    <link rel="stylesheet" href="weather-style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Weather Dashboard</h1>
+        <p>Check the weather in your city</p>
+        <div class="search-box">
+            <input type="text" id="city-input"
+                placeholder="Enter city name">
+            <button onclick="searchWeather()">Search</button>
+        </div>
+        <p id="message"></p>
+        <div id="weather-info" class="weather-card">
+            <h2 id="city-name">City Name</h2>
+            <div id="weather-icon">🌤️</div>
+            <h1 id="temperature">-- °C</h1>
+            <p id="condition">Weather Condition</p>
+            <div class="details">
+                <div>
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity">-- %</p>
+                </div>
+                <div>
+                    <h3>💨 Wind Speed</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+            </div>
+        </div>
+        <div id="forecast-section" class="forecast-section">
+            <h2>3-Day Forecast</h2>
+            <div id="forecast" class="forecast-container"></div>
+        </div>
+    </div>
+    <script src="weather-script.js"></script>
+</body>
+</html>
