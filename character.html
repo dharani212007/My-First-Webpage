@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Character Counter</title>
+    <link rel="stylesheet" href="character-style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Live Character Counter</h1>
+        <p>Start typing your text below!</p>
+        <textarea id="text-input"
+            placeholder="Type something here..."
+            maxlength="100"></textarea>
+        <div class="count-details">
+            <p>Characters: <span id="char-count">0</span>/100</p>
+            <p>Words: <span id="word-count">0</span></p>
+            <p>Remaining: <span id="remaining">100</span></p>
+        </div>
+        <p id="warning"></p>
+        <button onclick="clearText()">Clear</button>
+    </div>
+    <script src="character-script.js"></script>
+</body>
+</html>
